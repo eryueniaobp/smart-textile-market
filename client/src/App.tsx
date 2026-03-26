@@ -28,6 +28,7 @@ function App() {
     <ErrorBoundary>
       <ThemeProvider
         defaultTheme="light"
+        // Magazine editorial theme: ivory bg + forest green + gold
         // switchable
       >
         <TooltipProvider>
